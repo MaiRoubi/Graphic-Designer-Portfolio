@@ -429,7 +429,8 @@ text-align: center;
         padding: 40px 5%;
     }
    
-body { padding-top: 0; }
+body { padding-top: 100px;
+}
 #navBar ul { flex-wrap: wrap; justify-content: center; }
 
     #about .rdiv,
